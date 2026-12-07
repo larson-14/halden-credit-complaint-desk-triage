@@ -1,0 +1,8 @@
+jupyter
+matplotlib
+mlflow
+pandas
+python-dotenv
+scikit-learn
+seaborn
+
