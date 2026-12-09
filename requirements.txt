@@ -1,6 +1,8 @@
 jupyter
 matplotlib
-mlflow
+mlflow==2.9.2
+sqlalchemy==1.4.54
+alembic==1.13.3
 pandas
 python-dotenv
 scikit-learn
